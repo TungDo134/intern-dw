@@ -222,6 +222,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Project
+.env
+
 # Data
 data/
 DE_BAI.pdf
+DE_BAI.md

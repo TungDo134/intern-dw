@@ -1,0 +1,33 @@
+intern-dw
+├── .env
+├── .gitignore
+├── .python-version
+├── DE_BAI.pdf
+├── README.md
+├── data
+│   ├── bac_si.csv
+│   ├── ca_dieu_tri.csv
+│   ├── chi_nhanh.csv
+│   ├── dich_vu.csv
+│   ├── khach_hang.csv
+│   ├── lich_hen.csv
+│   ├── thanh_toan_bo_sung.csv
+│   └── thanh_toan_raw.csv
+├── project_structure.txt
+├── pyproject.toml
+├── src
+│   └── intern_dw
+│       ├── __init__.py
+│       ├── dic_tree.py
+│       ├── etl
+│       │   ├── README.md
+│       │   └── output
+│       ├── powerbi
+│       ├── report
+│       │   └── BAO_CAO.md
+│       ├── sql
+│       │   ├── phan_a.sql
+│       │   └── results
+│       └── utils
+│           └── import_csv.py
+└── uv.lock
