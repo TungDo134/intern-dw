@@ -1,0 +1,13 @@
+﻿ma_gd,ca_id,khach_hang_id,chi_nhanh_id,ngay_tt,so_tien,phuong_thuc,ghi_chu,ly_do_loi
+GD002750,CA00414,KH0228,CN03,31/02/2026,475000,chuyen_khoan,,Ngày không hợp lệ
+GD002756,CA97386,KH0536,CN01,13/07/2026,500.000 đ,chuyen_khoan,,Mã ca không hợp lệ
+GD002755,CA93417,KH1650,CN01,13/08/2026,"500,000",chuyen_khoan,,Mã ca không hợp lệ
+GD002754,CA91079,KH0029,CN01,02/07/2026,500.000 đ,chuyen_khoan,,Mã ca không hợp lệ
+GD002757,CA95312,KH0804,CN01,2026-07-01,500.000đ,chuyen_khoan,,Mã ca không hợp lệ
+GD002746,CA01327,KH0747,CN03,09/09/2026,,chuyen_khoan,Thiếu số tiền,Tiền không hợp lệ
+GD002749,CA02627,KH1684,CN01,26/07/2026,,the,Thiếu số tiền,Tiền không hợp lệ
+GD002751,CA02218,KH1398,CN04,31/02/2026,500.000 đ,chuyen_khoan,,Ngày không hợp lệ
+GD002747,CA01576,KH0921,CN04,13/08/2026,,tien_mat,Thiếu số tiền,Tiền không hợp lệ
+GD002752,CA02073,KH1283,CN02,2026-13-05,300000,tien_mat,,Ngày không hợp lệ
+GD002748,CA01522,KH0882,CN03,07/09/2026,,the,Thiếu số tiền,Tiền không hợp lệ
+GD002753,CA97746,KH0197,CN01,2026-08-02,500.000 đ,chuyen_khoan,,Mã ca không hợp lệ
