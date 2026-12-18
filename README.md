@@ -1,4 +1,4 @@
-# Bài test kỹ năng Thực tập sinh Data Warehouse — Nha Khoa Parkway
+# Bài test kỹ năng Thực tập sinh Data Warehouse
 
 Dự án phân tích hoạt động của 5 chi nhánh nha khoa trong quý 3/2026 trên dữ liệu giả lập. Phần SQL khai thác dữ liệu lịch hẹn và ca điều trị. Phần Python làm sạch giao dịch, đối soát số tiền đã thu với số tiền phải thu và tổng hợp công nợ theo chi nhánh. Dashboard Power BI cho phép xem doanh thu, số ca, thực thu và công nợ theo chi nhánh và tháng.
 
